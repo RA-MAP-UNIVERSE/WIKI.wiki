@@ -9,3 +9,6 @@ However, despite intensive efforts over the past decade to leverage emerging hig
 While there has been much excitement at the prospect of multiomics studies, most have been published in the bioinformatics or computational statistics literature. While there have been attempts to map a network based on transcriptomics data for RA (Wu et al, 2010 Plos ONE), in this project, we look specifically at response to treatment in early RA. We use a variety of analytical tools to identify RA patients at baseline likely to enter remission by the six month treatment time point. You can follow our progress here on GITHUB and at the RA-MAP website.
 
 The RA-MAP Team
+
+![The RA-MAP Crew](https://github.com/dennislendrem/RA-MAP-UNIVERSE/raw/master/DSC_0006_2.JPG)
+
